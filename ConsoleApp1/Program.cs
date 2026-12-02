@@ -1,24 +1,20 @@
 ﻿//Arash Imani 
 Console.Clear();
-Console.Write("Enter your salary: ");
-var num = Convert.ToDouble(Console.ReadLine());
-
-if (num < 100)
+Console.Write("number 1/3: ");
+var num1=Convert.ToDouble(Console.ReadLine());
+Console.Write("number 2/3: ");
+var num2=Convert.ToDouble(Console.ReadLine());
+Console.Write("number 3/3: ");
+var num3=Convert.ToDouble(Console.ReadLine());
+if (num1 > num2 && num1 > num3)
 {
-    Console.WriteLine("You are not required to pay taxes");
+    Console.WriteLine($"Number ({num1}) is the biggest");
 }
-if (num >= 100 && num < 200)
+if (num2 > num1 && num2 > num3)
 {
-    var extra = num - 100;
-    var tax = extra * 0.05;
-    var total = num - tax;
-    Console.WriteLine($"Your total salary after taxes being paid is {total}$");
+    Console.WriteLine($"Number ({num2}) is the biggest");
 }
-
-if (num >= 200)
+if (num3 > num1 && num3 > num2)
 {
-    var extra1 = num - 200;
-    var tax = extra1 * 0.09;
-    var total2 = num - tax;
-    Console.WriteLine($"Your total salary after taxes being paid is {total2}$");
+    Console.WriteLine($"Number ({num3}) is the biggest");
 }
